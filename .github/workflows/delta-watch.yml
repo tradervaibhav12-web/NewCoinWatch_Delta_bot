@@ -1,0 +1,45 @@
+name: Delta listing watcher
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # every 5 minutes (GitHub's minimum; may be delayed a few minutes)
+  workflow_dispatch:         # lets you run it manually from the Actions tab
+
+permissions:
+  contents: write            # needed to save seen_products.json back to the repo
+
+concurrency:
+  group: delta-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependency
+        run: pip install requests
+
+      - name: Run watcher
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Uncomment if your account is on the global site:
+          # DELTA_BASE_URL: https://api.delta.exchange
+        run: python delta_listing_watcher.py
+
+      - name: Save snapshot
+        run: |
+          git config user.name "delta-watch-bot"
+          git config user.email "delta-watch-bot@users.noreply.github.com"
+          git add seen_products.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update product snapshot"
+            git push
+          fi
