@@ -6815,14 +6815,6 @@
     "state": "live",
     "launch_time": "2026-09-25T12:05:04Z"
   },
-  "169846": {
-    "id": 169846,
-    "symbol": "C-ETH-1450-071226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-06T12:00:34Z"
-  },
   "169849": {
     "id": 169849,
     "symbol": "C-ETH-1390-071226",
@@ -6830,6 +6822,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-12-06T12:00:35Z"
+  },
+  "169846": {
+    "id": 169846,
+    "symbol": "C-ETH-1450-071226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-06T12:00:34Z"
   },
   "168598": {
     "id": 168598,
