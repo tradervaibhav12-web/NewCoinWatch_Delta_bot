@@ -9479,14 +9479,6 @@
     "state": "live",
     "launch_time": "2025-01-10T07:38:07Z"
   },
-  "169521": {
-    "id": 169521,
-    "symbol": "C-BTC-43000-081226",
-    "contract_type": "call_options",
-    "underlying": "BTC",
-    "state": "live",
-    "launch_time": "2026-12-05T12:00:31Z"
-  },
   "169520": {
     "id": 169520,
     "symbol": "C-BTC-43200-081226",
@@ -9494,6 +9486,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-05T12:00:30Z"
+  },
+  "169521": {
+    "id": 169521,
+    "symbol": "C-BTC-43000-081226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-05T12:00:31Z"
   },
   "161298": {
     "id": 161298,
