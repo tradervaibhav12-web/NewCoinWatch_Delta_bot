@@ -855,6 +855,14 @@
     "state": "live",
     "launch_time": "2026-12-04T22:50:32Z"
   },
+  "170004": {
+    "id": 170004,
+    "symbol": "P-XAUT-3860-081226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-06T23:15:24Z"
+  },
   "169709": {
     "id": 169709,
     "symbol": "C-ETH-900-290127",
