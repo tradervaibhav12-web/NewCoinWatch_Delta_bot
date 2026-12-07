@@ -1,4 +1,20 @@
 {
+  "26539": {
+    "id": 26539,
+    "symbol": "LISTAUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "LISTA",
+    "state": "live",
+    "launch_time": "2024-07-02T05:07:01Z"
+  },
+  "169585": {
+    "id": 169585,
+    "symbol": "C-BTC-41200-081226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-05T12:10:24Z"
+  },
   "169927": {
     "id": 169927,
     "symbol": "C-BTC-51600-091226",
@@ -3166,6 +3182,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-03T12:15:17Z"
+  },
+  "170220": {
+    "id": 170220,
+    "symbol": "C-XAUT-3810-091226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-07T23:25:24Z"
   },
   "162003": {
     "id": 162003,
@@ -7447,14 +7471,6 @@
     "state": "live",
     "launch_time": "2026-11-20T16:05:21Z"
   },
-  "26539": {
-    "id": 26539,
-    "symbol": "LISTAUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "LISTA",
-    "state": "live",
-    "launch_time": "2024-07-02T05:07:01Z"
-  },
   "170060": {
     "id": 170060,
     "symbol": "MV-BTC-48200-081226",
@@ -7462,14 +7478,6 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-07T10:00:00Z"
-  },
-  "169585": {
-    "id": 169585,
-    "symbol": "C-BTC-41200-081226",
-    "contract_type": "call_options",
-    "underlying": "BTC",
-    "state": "live",
-    "launch_time": "2026-12-05T12:10:24Z"
   },
   "169204": {
     "id": 169204,
@@ -7566,6 +7574,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-10-31T13:50:06Z"
+  },
+  "170219": {
+    "id": 170219,
+    "symbol": "P-XAUT-3810-091226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-07T23:25:24Z"
   },
   "168650": {
     "id": 168650,
