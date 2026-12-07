@@ -3471,6 +3471,14 @@
     "state": "live",
     "launch_time": "2026-12-05T12:30:24Z"
   },
+  "170218": {
+    "id": 170218,
+    "symbol": "P-XAUT-3840-091226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-07T20:40:24Z"
+  },
   "169974": {
     "id": 169974,
     "symbol": "P-XAUT-3720-081226",
