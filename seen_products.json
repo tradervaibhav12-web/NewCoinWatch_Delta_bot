@@ -11751,6 +11751,14 @@
     "state": "live",
     "launch_time": "2026-09-25T12:05:20Z"
   },
+  "170270": {
+    "id": 170270,
+    "symbol": "MV-BTC-47200-091226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-08T14:50:00Z"
+  },
   "170193": {
     "id": 170193,
     "symbol": "C-XAUT-3790-091226",
