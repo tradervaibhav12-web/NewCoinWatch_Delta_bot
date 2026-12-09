@@ -6871,14 +6871,6 @@
     "state": "live",
     "launch_time": "2026-12-04T23:45:19Z"
   },
-  "170298": {
-    "id": 170298,
-    "symbol": "P-XAUT-3720-101226",
-    "contract_type": "put_options",
-    "underlying": "XAUT",
-    "state": "live",
-    "launch_time": "2026-12-08T16:00:35Z"
-  },
   "170282": {
     "id": 170282,
     "symbol": "P-XAUT-3790-111226",
@@ -6886,6 +6878,14 @@
     "underlying": "XAUT",
     "state": "live",
     "launch_time": "2026-12-08T16:00:29Z"
+  },
+  "170298": {
+    "id": 170298,
+    "symbol": "P-XAUT-3720-101226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-08T16:00:35Z"
   },
   "160911": {
     "id": 160911,
