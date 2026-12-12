@@ -247,6 +247,14 @@
     "state": "live",
     "launch_time": "2026-12-04T23:30:04Z"
   },
+  "170977": {
+    "id": 170977,
+    "symbol": "P-BTC-49600-141226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-12T11:15:15Z"
+  },
   "155026": {
     "id": 155026,
     "symbol": "C-BTC-83000-251226",
