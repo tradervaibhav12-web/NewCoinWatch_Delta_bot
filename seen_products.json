@@ -10111,6 +10111,14 @@
     "state": "live",
     "launch_time": "2026-12-10T17:20:25Z"
   },
+  "170968": {
+    "id": 170968,
+    "symbol": "MV-BTC-47400-121226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-12T01:45:00Z"
+  },
   "115663": {
     "id": 115663,
     "symbol": "LITUSD",
