@@ -8151,14 +8151,6 @@
     "state": "live",
     "launch_time": "2026-11-05T23:10:02Z"
   },
-  "171081": {
-    "id": 171081,
-    "symbol": "C-XAUT-3660-141226",
-    "contract_type": "call_options",
-    "underlying": "XAUT",
-    "state": "live",
-    "launch_time": "2026-12-12T16:00:32Z"
-  },
   "171077": {
     "id": 171077,
     "symbol": "C-XAUT-3700-141226",
@@ -8166,6 +8158,14 @@
     "underlying": "XAUT",
     "state": "live",
     "launch_time": "2026-12-12T16:00:31Z"
+  },
+  "171081": {
+    "id": 171081,
+    "symbol": "C-XAUT-3660-141226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-12T16:00:32Z"
   },
   "168309": {
     "id": 168309,
