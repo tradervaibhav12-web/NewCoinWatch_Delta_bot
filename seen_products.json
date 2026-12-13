@@ -5591,6 +5591,14 @@
     "state": "live",
     "launch_time": "2026-12-12T16:00:30Z"
   },
+  "171108": {
+    "id": 171108,
+    "symbol": "MV-BTC-48600-131226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-13T08:00:00Z"
+  },
   "18288": {
     "id": 18288,
     "symbol": "HBARUSD",
@@ -5622,6 +5630,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-10T15:50:16Z"
+  },
+  "171110": {
+    "id": 171110,
+    "symbol": "C-BTC-50200-131226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-13T08:00:10Z"
   },
   "157375": {
     "id": 157375,
@@ -8559,6 +8575,14 @@
     "state": "live",
     "launch_time": "2026-12-12T12:05:19Z"
   },
+  "171109": {
+    "id": 171109,
+    "symbol": "P-BTC-50200-131226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-13T08:00:09Z"
+  },
   "167597": {
     "id": 167597,
     "symbol": "C-BTC-51000-181226",
@@ -9990,6 +10014,14 @@
     "underlying": "MSTRB",
     "state": "live",
     "launch_time": "2026-07-09T09:35:21Z"
+  },
+  "171107": {
+    "id": 171107,
+    "symbol": "P-BTC-50800-151226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-13T07:45:14Z"
   },
   "167407": {
     "id": 167407,
