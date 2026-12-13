@@ -5567,6 +5567,14 @@
     "state": "live",
     "launch_time": "2026-09-25T12:00:08Z"
   },
+  "171188": {
+    "id": 171188,
+    "symbol": "C-BTC-51200-161226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-13T13:40:16Z"
+  },
   "167287": {
     "id": 167287,
     "symbol": "C-BTC-56000-181226",
