@@ -263,6 +263,14 @@
     "state": "live",
     "launch_time": "2026-12-13T12:00:38Z"
   },
+  "171190": {
+    "id": 171190,
+    "symbol": "C-ETH-1530-141226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-13T14:05:20Z"
+  },
   "96874": {
     "id": 96874,
     "symbol": "XPLUSD",
@@ -1438,6 +1446,14 @@
     "underlying": "GOOGLB",
     "state": "live",
     "launch_time": "2026-11-16T08:49:59Z"
+  },
+  "171189": {
+    "id": 171189,
+    "symbol": "P-ETH-1530-141226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-13T14:05:20Z"
   },
   "166777": {
     "id": 166777,
@@ -7583,6 +7599,14 @@
     "state": "live",
     "launch_time": "2026-12-03T12:10:13Z"
   },
+  "171191": {
+    "id": 171191,
+    "symbol": "P-ETH-1580-161226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-13T14:05:23Z"
+  },
   "168328": {
     "id": 168328,
     "symbol": "C-BTC-55500-181226",
@@ -10422,6 +10446,14 @@
     "underlying": "BNB",
     "state": "live",
     "launch_time": "2024-04-10T07:03:43Z"
+  },
+  "171192": {
+    "id": 171192,
+    "symbol": "C-ETH-1580-161226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-13T14:05:24Z"
   },
   "164311": {
     "id": 164311,
