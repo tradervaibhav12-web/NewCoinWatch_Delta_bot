@@ -4807,6 +4807,14 @@
     "state": "live",
     "launch_time": "2024-07-01T11:15:09Z"
   },
+  "171460": {
+    "id": 171460,
+    "symbol": "C-XAUT-3760-161226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-15T03:15:26Z"
+  },
   "171162": {
     "id": 171162,
     "symbol": "C-ETH-1420-161226",
