@@ -1,4 +1,12 @@
 {
+  "168468": {
+    "id": 168468,
+    "symbol": "P-ETH-1450-181226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-03T09:55:35Z"
+  },
   "142749": {
     "id": 142749,
     "symbol": "MRVLBUSD",
@@ -7231,6 +7239,14 @@
     "state": "live",
     "launch_time": "2025-01-22T10:45:04Z"
   },
+  "171633": {
+    "id": 171633,
+    "symbol": "C-XAUT-3630-181226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-16T02:15:24Z"
+  },
   "169324": {
     "id": 169324,
     "symbol": "C-ETH-1350-181226",
@@ -8310,14 +8326,6 @@
     "underlying": "GLM",
     "state": "live",
     "launch_time": "2025-02-20T08:47:06Z"
-  },
-  "168468": {
-    "id": 168468,
-    "symbol": "P-ETH-1450-181226",
-    "contract_type": "put_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-03T09:55:35Z"
   },
   "161824": {
     "id": 161824,
@@ -9558,6 +9566,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-04T19:05:08Z"
+  },
+  "171632": {
+    "id": 171632,
+    "symbol": "P-XAUT-3630-181226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-16T02:15:24Z"
   },
   "161320": {
     "id": 161320,
