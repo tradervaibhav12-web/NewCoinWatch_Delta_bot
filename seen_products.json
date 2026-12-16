@@ -1,4 +1,12 @@
 {
+  "142749": {
+    "id": 142749,
+    "symbol": "MRVLBUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "MRVLB",
+    "state": "live",
+    "launch_time": "2026-07-17T10:50:37Z"
+  },
   "171542": {
     "id": 171542,
     "symbol": "P-BTC-44600-181226",
@@ -854,6 +862,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-11-02T03:25:08Z"
+  },
+  "171630": {
+    "id": 171630,
+    "symbol": "P-XAUT-3630-171226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-16T00:20:24Z"
   },
   "167336": {
     "id": 167336,
@@ -6335,6 +6351,14 @@
     "state": "live",
     "launch_time": "2026-10-31T13:45:08Z"
   },
+  "171631": {
+    "id": 171631,
+    "symbol": "C-XAUT-3630-171226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-16T00:20:24Z"
+  },
   "171233": {
     "id": 171233,
     "symbol": "C-BTC-46600-161226",
@@ -8302,14 +8326,6 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-11-04T03:00:10Z"
-  },
-  "142749": {
-    "id": 142749,
-    "symbol": "MRVLBUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "MRVLB",
-    "state": "live",
-    "launch_time": "2026-07-17T10:50:37Z"
   },
   "114717": {
     "id": 114717,
