@@ -6671,14 +6671,6 @@
     "state": "live",
     "launch_time": "2026-11-13T03:10:02Z"
   },
-  "45538": {
-    "id": 45538,
-    "symbol": "PNUTUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "PNUT",
-    "state": "live",
-    "launch_time": "2024-11-15T03:45:23Z"
-  },
   "171550": {
     "id": 171550,
     "symbol": "C-BTC-44600-181226",
