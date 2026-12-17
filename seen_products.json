@@ -6151,6 +6151,14 @@
     "state": "live",
     "launch_time": "2026-07-10T11:40:53Z"
   },
+  "171835": {
+    "id": 171835,
+    "symbol": "MV-BTC-45000-181226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-17T10:00:00Z"
+  },
   "16614": {
     "id": 16614,
     "symbol": "ADAUSD",
