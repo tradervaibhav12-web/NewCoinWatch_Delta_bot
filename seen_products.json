@@ -4815,6 +4815,14 @@
     "state": "live",
     "launch_time": "2026-12-14T12:00:37Z"
   },
+  "171816": {
+    "id": 171816,
+    "symbol": "C-BTC-45400-191226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-17T01:00:18Z"
+  },
   "164486": {
     "id": 164486,
     "symbol": "C-BTC-51000-290127",
@@ -6031,6 +6039,14 @@
     "state": "live",
     "launch_time": "2026-12-14T22:35:28Z"
   },
+  "171815": {
+    "id": 171815,
+    "symbol": "P-BTC-45400-191226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-17T01:00:17Z"
+  },
   "167355": {
     "id": 167355,
     "symbol": "C-BTC-49000-260227",
@@ -6366,6 +6382,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-12-11T12:00:39Z"
+  },
+  "171814": {
+    "id": 171814,
+    "symbol": "MV-BTC-44400-171226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-17T01:00:00Z"
   },
   "55653": {
     "id": 55653,
