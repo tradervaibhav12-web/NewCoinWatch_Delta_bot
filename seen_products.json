@@ -455,6 +455,14 @@
     "state": "live",
     "launch_time": "2026-12-17T07:40:15Z"
   },
+  "171987": {
+    "id": 171987,
+    "symbol": "P-BTC-48400-191226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-17T18:15:13Z"
+  },
   "171979": {
     "id": 171979,
     "symbol": "C-BTC-48400-201226",
@@ -6742,6 +6750,14 @@
     "underlying": "PLTRB",
     "state": "live",
     "launch_time": "2026-07-15T09:28:06Z"
+  },
+  "171988": {
+    "id": 171988,
+    "symbol": "C-BTC-48400-191226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-17T18:15:15Z"
   },
   "155023": {
     "id": 155023,
