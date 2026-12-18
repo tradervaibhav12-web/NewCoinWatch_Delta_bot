@@ -2719,6 +2719,14 @@
     "state": "live",
     "launch_time": "2026-12-11T12:15:10Z"
   },
+  "172142": {
+    "id": 172142,
+    "symbol": "P-BTC-52000-080127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T14:45:10Z"
+  },
   "171938": {
     "id": 171938,
     "symbol": "P-XAUT-3690-191226",
@@ -5071,6 +5079,14 @@
     "state": "live",
     "launch_time": "2026-12-16T12:00:23Z"
   },
+  "172143": {
+    "id": 172143,
+    "symbol": "C-BTC-52000-080127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T14:45:11Z"
+  },
   "171956": {
     "id": 171956,
     "symbol": "C-XAUT-3610-191226",
@@ -5719,6 +5735,14 @@
     "state": "live",
     "launch_time": "2024-04-18T12:57:26Z"
   },
+  "172145": {
+    "id": 172145,
+    "symbol": "C-BTC-47200-211226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T14:45:20Z"
+  },
   "159824": {
     "id": 159824,
     "symbol": "IOSTUSD",
@@ -5918,6 +5942,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-09-25T12:00:05Z"
+  },
+  "172144": {
+    "id": 172144,
+    "symbol": "P-BTC-47200-211226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T14:45:18Z"
   },
   "168635": {
     "id": 168635,
