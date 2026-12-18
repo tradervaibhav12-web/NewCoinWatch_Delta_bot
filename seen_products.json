@@ -1207,6 +1207,14 @@
     "state": "live",
     "launch_time": "2026-12-04T23:20:06Z"
   },
+  "172208": {
+    "id": 172208,
+    "symbol": "C-BTC-47400-191226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T18:30:12Z"
+  },
   "172011": {
     "id": 172011,
     "symbol": "P-BTC-45000-080127",
@@ -5223,6 +5231,14 @@
     "state": "live",
     "launch_time": "2026-12-17T12:00:27Z"
   },
+  "172206": {
+    "id": 172206,
+    "symbol": "MV-BTC-45800-191226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T18:30:00Z"
+  },
   "168749": {
     "id": 168749,
     "symbol": "P-BTC-40000-260227",
@@ -5238,6 +5254,14 @@
     "underlying": "PARTI",
     "state": "live",
     "launch_time": "2025-12-01T07:56:10Z"
+  },
+  "172207": {
+    "id": 172207,
+    "symbol": "P-BTC-47400-191226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T18:30:10Z"
   },
   "172073": {
     "id": 172073,
