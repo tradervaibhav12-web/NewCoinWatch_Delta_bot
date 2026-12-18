@@ -1007,14 +1007,6 @@
     "state": "live",
     "launch_time": "2026-10-30T12:00:44Z"
   },
-  "171711": {
-    "id": 171711,
-    "symbol": "C-ETH-1400-191226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-16T12:00:50Z"
-  },
   "171712": {
     "id": 171712,
     "symbol": "C-ETH-1380-191226",
@@ -1022,6 +1014,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-12-16T12:00:51Z"
+  },
+  "171711": {
+    "id": 171711,
+    "symbol": "C-ETH-1400-191226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-16T12:00:50Z"
   },
   "171703": {
     "id": 171703,
