@@ -183,6 +183,14 @@
     "state": "live",
     "launch_time": "2026-09-28T01:50:16Z"
   },
+  "172365": {
+    "id": 172365,
+    "symbol": "C-BTC-49600-211226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-19T14:50:13Z"
+  },
   "172286": {
     "id": 172286,
     "symbol": "P-ETH-1680-201226",
