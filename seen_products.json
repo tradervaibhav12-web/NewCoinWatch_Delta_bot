@@ -1127,6 +1127,14 @@
     "state": "live",
     "launch_time": "2026-11-13T03:15:03Z"
   },
+  "172393": {
+    "id": 172393,
+    "symbol": "MV-BTC-46600-201226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-19T17:55:00Z"
+  },
   "142748": {
     "id": 142748,
     "symbol": "TSMBUSD",
@@ -4702,6 +4710,14 @@
     "underlying": "COINB",
     "state": "live",
     "launch_time": "2026-11-16T08:50:03Z"
+  },
+  "172394": {
+    "id": 172394,
+    "symbol": "P-BTC-45800-221226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-19T17:55:14Z"
   },
   "172093": {
     "id": 172093,
@@ -8334,6 +8350,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-10-29T22:05:03Z"
+  },
+  "172395": {
+    "id": 172395,
+    "symbol": "C-BTC-45800-221226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-19T17:55:15Z"
   },
   "171052": {
     "id": 171052,
