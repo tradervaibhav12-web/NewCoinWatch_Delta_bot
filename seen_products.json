@@ -1,4 +1,36 @@
 {
+  "155244": {
+    "id": 155244,
+    "symbol": "C-BTC-104000-251226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-09-25T12:25:05Z"
+  },
+  "89751": {
+    "id": 89751,
+    "symbol": "PROVEUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "PROVE",
+    "state": "live",
+    "launch_time": "2025-08-14T06:39:06Z"
+  },
+  "67709": {
+    "id": 67709,
+    "symbol": "REDUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "RED",
+    "state": "live",
+    "launch_time": "2025-03-17T11:24:20Z"
+  },
+  "110377": {
+    "id": 110377,
+    "symbol": "TNSRUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "TNSR",
+    "state": "live",
+    "launch_time": "2025-12-01T07:56:09Z"
+  },
   "58203": {
     "id": 58203,
     "symbol": "COOKIEUSD",
@@ -6287,6 +6319,14 @@
     "state": "live",
     "launch_time": "2025-06-04T07:14:09Z"
   },
+  "172289": {
+    "id": 172289,
+    "symbol": "MV-BTC-46800-201226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-19T10:30:00Z"
+  },
   "171855": {
     "id": 171855,
     "symbol": "P-BTC-46200-201226",
@@ -6486,6 +6526,14 @@
     "underlying": "CBRSB",
     "state": "live",
     "launch_time": "2026-07-10T11:40:53Z"
+  },
+  "172288": {
+    "id": 172288,
+    "symbol": "MV-BTC-47000-201226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-19T10:00:00Z"
   },
   "16614": {
     "id": 16614,
@@ -7655,14 +7703,6 @@
     "state": "live",
     "launch_time": "2026-12-17T16:00:31Z"
   },
-  "155244": {
-    "id": 155244,
-    "symbol": "C-BTC-104000-251226",
-    "contract_type": "call_options",
-    "underlying": "BTC",
-    "state": "live",
-    "launch_time": "2026-09-25T12:25:05Z"
-  },
   "155169": {
     "id": 155169,
     "symbol": "P-BTC-93000-251226",
@@ -7670,30 +7710,6 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-09-25T12:05:04Z"
-  },
-  "89751": {
-    "id": 89751,
-    "symbol": "PROVEUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "PROVE",
-    "state": "live",
-    "launch_time": "2025-08-14T06:39:06Z"
-  },
-  "67709": {
-    "id": 67709,
-    "symbol": "REDUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "RED",
-    "state": "live",
-    "launch_time": "2025-03-17T11:24:20Z"
-  },
-  "110377": {
-    "id": 110377,
-    "symbol": "TNSRUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "TNSR",
-    "state": "live",
-    "launch_time": "2025-12-01T07:56:09Z"
   },
   "172263": {
     "id": 172263,
