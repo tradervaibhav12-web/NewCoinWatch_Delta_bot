@@ -3423,6 +3423,14 @@
     "state": "live",
     "launch_time": "2026-12-19T12:00:25Z"
   },
+  "172398": {
+    "id": 172398,
+    "symbol": "P-BTC-44000-221226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-20T03:05:14Z"
+  },
   "172345": {
     "id": 172345,
     "symbol": "P-BTC-48800-221226",
@@ -5047,6 +5055,14 @@
     "state": "live",
     "launch_time": "2026-12-18T16:05:24Z"
   },
+  "172400": {
+    "id": 172400,
+    "symbol": "MV-BTC-46400-201226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-20T03:15:00Z"
+  },
   "18288": {
     "id": 18288,
     "symbol": "HBARUSD",
@@ -6046,6 +6062,14 @@
     "underlying": "MEME",
     "state": "live",
     "launch_time": "2024-04-30T04:45:44Z"
+  },
+  "172399": {
+    "id": 172399,
+    "symbol": "C-BTC-44000-221226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-20T03:05:15Z"
   },
   "172340": {
     "id": 172340,
