@@ -7279,6 +7279,14 @@
     "state": "live",
     "launch_time": "2026-12-03T12:20:08Z"
   },
+  "172715": {
+    "id": 172715,
+    "symbol": "C-XAUT-3560-231226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-21T17:30:26Z"
+  },
   "170867": {
     "id": 170867,
     "symbol": "P-ETH-1200-010127",
@@ -7798,6 +7806,14 @@
     "underlying": "NVDAB",
     "state": "live",
     "launch_time": "2026-11-16T08:50:00Z"
+  },
+  "172714": {
+    "id": 172714,
+    "symbol": "P-XAUT-3560-231226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-21T17:30:26Z"
   },
   "172443": {
     "id": 172443,
