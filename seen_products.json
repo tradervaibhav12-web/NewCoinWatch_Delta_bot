@@ -8071,6 +8071,14 @@
     "state": "live",
     "launch_time": "2026-09-25T12:00:31Z"
   },
+  "172567": {
+    "id": 172567,
+    "symbol": "P-XAUT-3560-221226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-21T02:30:25Z"
+  },
   "171492": {
     "id": 171492,
     "symbol": "P-BTC-43500-010127",
