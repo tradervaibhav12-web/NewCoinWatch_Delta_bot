@@ -607,6 +607,14 @@
     "state": "live",
     "launch_time": "2026-12-15T05:25:08Z"
   },
+  "172716": {
+    "id": 172716,
+    "symbol": "MV-BTC-44600-221226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T19:45:00Z"
+  },
   "172366": {
     "id": 172366,
     "symbol": "P-ETH-1440-221226",
@@ -3166,6 +3174,14 @@
     "underlying": "SOL",
     "state": "live",
     "launch_time": "2026-02-23T10:48:20Z"
+  },
+  "172717": {
+    "id": 172717,
+    "symbol": "P-BTC-43400-221226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T19:45:10Z"
   },
   "161328": {
     "id": 161328,
