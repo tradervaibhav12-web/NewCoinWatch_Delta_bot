@@ -4727,6 +4727,14 @@
     "state": "live",
     "launch_time": "2026-12-05T12:50:28Z"
   },
+  "172585": {
+    "id": 172585,
+    "symbol": "C-BTC-42800-231226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T10:15:17Z"
+  },
   "169717": {
     "id": 169717,
     "symbol": "P-BTC-27000-290127",
@@ -4750,6 +4758,14 @@
     "underlying": "AIO",
     "state": "live",
     "launch_time": "2025-08-14T06:39:22Z"
+  },
+  "172583": {
+    "id": 172583,
+    "symbol": "MV-BTC-45200-221226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T10:00:00Z"
   },
   "169440": {
     "id": 169440,
@@ -6102,6 +6118,14 @@
     "underlying": "CAP",
     "state": "live",
     "launch_time": "2026-10-08T12:43:57Z"
+  },
+  "172582": {
+    "id": 172582,
+    "symbol": "MV-BTC-45200-211226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T09:50:00Z"
   },
   "172042": {
     "id": 172042,
@@ -7470,6 +7494,14 @@
     "underlying": "RARE",
     "state": "live",
     "launch_time": "2025-03-17T11:53:27Z"
+  },
+  "172584": {
+    "id": 172584,
+    "symbol": "P-BTC-42800-231226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T10:15:16Z"
   },
   "172350": {
     "id": 172350,
