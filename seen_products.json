@@ -7151,6 +7151,14 @@
     "state": "live",
     "launch_time": "2026-12-11T12:10:09Z"
   },
+  "172568": {
+    "id": 172568,
+    "symbol": "MV-BTC-45600-211226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-21T03:05:00Z"
+  },
   "172194": {
     "id": 172194,
     "symbol": "C-BTC-53000-080127",
