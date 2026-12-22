@@ -2807,6 +2807,14 @@
     "state": "live",
     "launch_time": "2026-12-05T12:50:03Z"
   },
+  "172780": {
+    "id": 172780,
+    "symbol": "C-XAUT-3520-221226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-22T13:05:23Z"
+  },
   "172488": {
     "id": 172488,
     "symbol": "P-ETH-1660-231226",
@@ -7190,6 +7198,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-12-20T12:00:42Z"
+  },
+  "172779": {
+    "id": 172779,
+    "symbol": "P-XAUT-3520-221226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-22T13:05:23Z"
   },
   "162339": {
     "id": 162339,
