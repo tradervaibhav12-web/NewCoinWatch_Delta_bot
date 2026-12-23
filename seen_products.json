@@ -5615,6 +5615,14 @@
     "state": "live",
     "launch_time": "2026-09-25T12:00:30Z"
   },
+  "173033": {
+    "id": 173033,
+    "symbol": "P-XAUT-3650-241226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-23T20:35:22Z"
+  },
   "172789": {
     "id": 172789,
     "symbol": "C-XAUT-3570-251226",
@@ -7247,6 +7255,14 @@
     "state": "live",
     "launch_time": "2026-11-13T02:45:02Z"
   },
+  "173034": {
+    "id": 173034,
+    "symbol": "C-XAUT-3650-241226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-23T20:35:23Z"
+  },
   "173003": {
     "id": 173003,
     "symbol": "P-BTC-46200-251226",
@@ -7366,6 +7382,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-11-13T15:40:02Z"
+  },
+  "173035": {
+    "id": 173035,
+    "symbol": "P-XAUT-3650-251226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-23T20:35:23Z"
   },
   "170775": {
     "id": 170775,
@@ -10246,6 +10270,14 @@
     "underlying": "XAUT",
     "state": "live",
     "launch_time": "2026-12-18T16:05:27Z"
+  },
+  "173036": {
+    "id": 173036,
+    "symbol": "C-XAUT-3650-251226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-23T20:35:24Z"
   },
   "164707": {
     "id": 164707,
