@@ -735,14 +735,6 @@
     "state": "live",
     "launch_time": "2026-11-27T13:30:08Z"
   },
-  "173122": {
-    "id": 173122,
-    "symbol": "C-ETH-1660-271226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-24T12:00:46Z"
-  },
   "173094": {
     "id": 173094,
     "symbol": "C-BTC-49200-271226",
@@ -750,6 +742,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-24T12:00:26Z"
+  },
+  "173122": {
+    "id": 173122,
+    "symbol": "C-ETH-1660-271226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-24T12:00:46Z"
   },
   "165830": {
     "id": 165830,
