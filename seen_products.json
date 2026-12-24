@@ -1263,6 +1263,14 @@
     "state": "live",
     "launch_time": "2025-01-22T10:45:08Z"
   },
+  "173230": {
+    "id": 173230,
+    "symbol": "C-ETH-1490-251226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-24T19:30:21Z"
+  },
   "167167": {
     "id": 167167,
     "symbol": "C-BTC-62000-260227",
@@ -2526,6 +2534,14 @@
     "underlying": "BR",
     "state": "live",
     "launch_time": "2026-10-08T12:43:57Z"
+  },
+  "173231": {
+    "id": 173231,
+    "symbol": "P-ETH-1440-271226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-24T19:30:26Z"
   },
   "155207": {
     "id": 155207,
@@ -4727,6 +4743,14 @@
     "state": "live",
     "launch_time": "2025-01-24T05:55:24Z"
   },
+  "173229": {
+    "id": 173229,
+    "symbol": "P-ETH-1490-251226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-24T19:30:20Z"
+  },
   "143333": {
     "id": 143333,
     "symbol": "AKEUSD",
@@ -6214,6 +6238,14 @@
     "underlying": "COOKIE",
     "state": "live",
     "launch_time": "2025-01-24T05:55:05Z"
+  },
+  "173232": {
+    "id": 173232,
+    "symbol": "C-ETH-1440-271226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-24T19:30:27Z"
   },
   "143332": {
     "id": 143332,
