@@ -151,6 +151,14 @@
     "state": "live",
     "launch_time": "2026-11-13T03:15:03Z"
   },
+  "173070": {
+    "id": 173070,
+    "symbol": "C-XAUT-3690-251226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-24T09:20:27Z"
+  },
   "172794": {
     "id": 172794,
     "symbol": "P-XAUT-3600-241226",
@@ -1518,6 +1526,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-12-11T12:05:34Z"
+  },
+  "173067": {
+    "id": 173067,
+    "symbol": "P-XAUT-3690-241226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-24T09:20:26Z"
   },
   "172940": {
     "id": 172940,
@@ -5358,6 +5374,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-10-31T13:45:08Z"
+  },
+  "173069": {
+    "id": 173069,
+    "symbol": "P-XAUT-3690-251226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-24T09:20:27Z"
   },
   "165817": {
     "id": 165817,
@@ -10054,6 +10078,14 @@
     "underlying": "FARTCOIN",
     "state": "live",
     "launch_time": "2025-01-06T08:00:23Z"
+  },
+  "173068": {
+    "id": 173068,
+    "symbol": "C-XAUT-3690-241226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-24T09:20:26Z"
   },
   "172045": {
     "id": 172045,
