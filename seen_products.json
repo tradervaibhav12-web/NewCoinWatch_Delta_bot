@@ -1039,6 +1039,14 @@
     "state": "live",
     "launch_time": "2026-12-04T22:25:17Z"
   },
+  "173150": {
+    "id": 173150,
+    "symbol": "MV-BTC-48600-251226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-24T13:30:00Z"
+  },
   "138890": {
     "id": 138890,
     "symbol": "VELVETUSD",
@@ -2190,6 +2198,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-04T23:10:06Z"
+  },
+  "173148": {
+    "id": 173148,
+    "symbol": "P-BTC-50800-271226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-24T13:05:14Z"
   },
   "165549": {
     "id": 165549,
@@ -5607,6 +5623,14 @@
     "state": "live",
     "launch_time": "2026-09-25T12:00:29Z"
   },
+  "173151": {
+    "id": 173151,
+    "symbol": "P-BTC-50200-251226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-24T13:30:10Z"
+  },
   "169437": {
     "id": 169437,
     "symbol": "C-BTC-32000-290127",
@@ -7919,6 +7943,14 @@
     "state": "live",
     "launch_time": "2026-12-18T12:55:07Z"
   },
+  "173152": {
+    "id": 173152,
+    "symbol": "C-BTC-50200-251226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-24T13:30:12Z"
+  },
   "158124": {
     "id": 158124,
     "symbol": "AVGOBUSD",
@@ -9166,6 +9198,14 @@
     "underlying": "IRYS",
     "state": "live",
     "launch_time": "2026-10-23T12:26:00Z"
+  },
+  "173149": {
+    "id": 173149,
+    "symbol": "C-BTC-50800-271226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-24T13:05:15Z"
   },
   "162838": {
     "id": 162838,
