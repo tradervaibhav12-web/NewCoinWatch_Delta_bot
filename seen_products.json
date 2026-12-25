@@ -9295,14 +9295,6 @@
     "state": "live",
     "launch_time": "2026-11-02T01:25:16Z"
   },
-  "173441": {
-    "id": 173441,
-    "symbol": "C-ETH-1530-261226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-25T15:05:21Z"
-  },
   "173438": {
     "id": 173438,
     "symbol": "P-BTC-48500-150127",
@@ -9310,6 +9302,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-25T15:05:07Z"
+  },
+  "173441": {
+    "id": 173441,
+    "symbol": "C-ETH-1530-261226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-25T15:05:21Z"
   },
   "62642": {
     "id": 62642,
