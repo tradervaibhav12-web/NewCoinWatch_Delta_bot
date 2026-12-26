@@ -951,14 +951,6 @@
     "state": "live",
     "launch_time": "2026-11-27T13:30:08Z"
   },
-  "173122": {
-    "id": 173122,
-    "symbol": "C-ETH-1660-271226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-24T12:00:46Z"
-  },
   "173094": {
     "id": 173094,
     "symbol": "C-BTC-49200-271226",
@@ -966,6 +958,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-24T12:00:26Z"
+  },
+  "173122": {
+    "id": 173122,
+    "symbol": "C-ETH-1660-271226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-24T12:00:46Z"
   },
   "165830": {
     "id": 165830,
@@ -1718,6 +1718,14 @@
     "underlying": "XAUT",
     "state": "live",
     "launch_time": "2026-12-26T16:00:32Z"
+  },
+  "173613": {
+    "id": 173613,
+    "symbol": "C-ETH-1680-291226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-26T18:15:27Z"
   },
   "173394": {
     "id": 173394,
@@ -5455,6 +5463,14 @@
     "state": "live",
     "launch_time": "2026-11-27T13:20:31Z"
   },
+  "173612": {
+    "id": 173612,
+    "symbol": "P-ETH-1680-291226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-26T18:15:26Z"
+  },
   "173379": {
     "id": 173379,
     "symbol": "P-BTC-52400-281226",
@@ -8567,6 +8583,14 @@
     "state": "live",
     "launch_time": "2026-12-26T12:00:44Z"
   },
+  "173610": {
+    "id": 173610,
+    "symbol": "P-ETH-1630-271226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-26T18:15:22Z"
+  },
   "172115": {
     "id": 172115,
     "symbol": "C-BTC-50000-080127",
@@ -8750,6 +8774,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-04T23:35:06Z"
+  },
+  "173611": {
+    "id": 173611,
+    "symbol": "C-ETH-1630-271226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-26T18:15:23Z"
   },
   "173242": {
     "id": 173242,
