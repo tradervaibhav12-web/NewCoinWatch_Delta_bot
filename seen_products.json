@@ -1,4 +1,12 @@
 {
+  "142753": {
+    "id": 142753,
+    "symbol": "RKLBBUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "RKLBB",
+    "state": "live",
+    "launch_time": "2026-07-17T10:50:37Z"
+  },
   "173503": {
     "id": 173503,
     "symbol": "C-BTC-61000-260327",
@@ -5463,6 +5471,14 @@
     "state": "live",
     "launch_time": "2026-12-18T12:00:37Z"
   },
+  "173515": {
+    "id": 173515,
+    "symbol": "C-XAUT-3720-010127",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-26T08:40:23Z"
+  },
   "173391": {
     "id": 173391,
     "symbol": "C-ETH-1800-150127",
@@ -7134,14 +7150,6 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-25T12:10:11Z"
-  },
-  "142753": {
-    "id": 142753,
-    "symbol": "RKLBBUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "RKLBB",
-    "state": "live",
-    "launch_time": "2026-07-17T10:50:37Z"
   },
   "172999": {
     "id": 172999,
