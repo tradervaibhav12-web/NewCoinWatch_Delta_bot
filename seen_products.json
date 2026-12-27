@@ -39,6 +39,14 @@
     "state": "live",
     "launch_time": "2026-12-26T04:15:08Z"
   },
+  "173702": {
+    "id": 173702,
+    "symbol": "C-BTC-46800-301226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-27T13:40:15Z"
+  },
   "173273": {
     "id": 173273,
     "symbol": "C-BTC-51000-260327",
@@ -1454,6 +1462,14 @@
     "underlying": "SWARMS",
     "state": "live",
     "launch_time": "2025-01-22T10:45:08Z"
+  },
+  "173701": {
+    "id": 173701,
+    "symbol": "P-BTC-47200-301226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-27T13:35:14Z"
   },
   "173439": {
     "id": 173439,
@@ -3342,6 +3358,14 @@
     "underlying": "LISTA",
     "state": "live",
     "launch_time": "2024-07-02T05:07:01Z"
+  },
+  "173706": {
+    "id": 173706,
+    "symbol": "P-BTC-48600-301226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-27T13:55:14Z"
   },
   "169697": {
     "id": 169697,
@@ -6239,6 +6263,14 @@
     "state": "live",
     "launch_time": "2026-10-31T13:45:09Z"
   },
+  "173707": {
+    "id": 173707,
+    "symbol": "C-BTC-48600-301226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-27T13:55:15Z"
+  },
   "173522": {
     "id": 173522,
     "symbol": "P-BTC-50000-291226",
@@ -6270,6 +6302,14 @@
     "underlying": "ORDI",
     "state": "live",
     "launch_time": "2024-04-30T04:45:48Z"
+  },
+  "173705": {
+    "id": 173705,
+    "symbol": "MV-BTC-49400-281226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-27T13:55:00Z"
   },
   "168690": {
     "id": 168690,
@@ -7095,6 +7135,14 @@
     "state": "live",
     "launch_time": "2026-12-25T12:00:37Z"
   },
+  "173703": {
+    "id": 173703,
+    "symbol": "P-ETH-1440-301226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-27T13:40:23Z"
+  },
   "93179": {
     "id": 93179,
     "symbol": "WLFIUSD",
@@ -7662,6 +7710,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-11T12:05:11Z"
+  },
+  "173704": {
+    "id": 173704,
+    "symbol": "C-ETH-1440-301226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-27T13:40:24Z"
   },
   "167203": {
     "id": 167203,
