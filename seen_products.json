@@ -2343,6 +2343,14 @@
     "state": "live",
     "launch_time": "2026-12-26T04:05:21Z"
   },
+  "173708": {
+    "id": 173708,
+    "symbol": "C-BTC-67000-260327",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-27T14:40:04Z"
+  },
   "49170": {
     "id": 49170,
     "symbol": "IOTAUSD",
@@ -6206,6 +6214,14 @@
     "underlying": "QQQB",
     "state": "live",
     "launch_time": "2026-11-16T08:50:00Z"
+  },
+  "173709": {
+    "id": 173709,
+    "symbol": "C-ETH-1720-291226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-27T14:40:23Z"
   },
   "161032": {
     "id": 161032,
