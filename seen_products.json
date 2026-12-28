@@ -295,6 +295,14 @@
     "state": "live",
     "launch_time": "2026-12-25T12:00:47Z"
   },
+  "173953": {
+    "id": 173953,
+    "symbol": "P-BTC-49800-311226",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-28T21:45:15Z"
+  },
   "173923": {
     "id": 173923,
     "symbol": "P-XAUT-3620-301226",
@@ -2510,6 +2518,14 @@
     "underlying": "IOTA",
     "state": "live",
     "launch_time": "2024-12-05T07:27:14Z"
+  },
+  "173954": {
+    "id": 173954,
+    "symbol": "C-BTC-49800-311226",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-28T21:45:17Z"
   },
   "173683": {
     "id": 173683,
@@ -8526,6 +8542,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-27T23:35:14Z"
+  },
+  "173952": {
+    "id": 173952,
+    "symbol": "MV-BTC-48800-291226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-28T21:45:00Z"
   },
   "173504": {
     "id": 173504,
