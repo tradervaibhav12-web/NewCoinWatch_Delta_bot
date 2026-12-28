@@ -71,6 +71,14 @@
     "state": "live",
     "launch_time": "2026-12-25T12:00:10Z"
   },
+  "173951": {
+    "id": 173951,
+    "symbol": "C-ETH-1660-311226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-28T21:30:26Z"
+  },
   "169735": {
     "id": 169735,
     "symbol": "C-BTC-29000-260227",
@@ -486,6 +494,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-26T05:00:04Z"
+  },
+  "173950": {
+    "id": 173950,
+    "symbol": "P-ETH-1660-311226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-28T21:30:25Z"
   },
   "173497": {
     "id": 173497,
@@ -5327,6 +5343,14 @@
     "state": "live",
     "launch_time": "2024-10-08T07:16:08Z"
   },
+  "173948": {
+    "id": 173948,
+    "symbol": "P-ETH-1610-291226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-28T21:30:22Z"
+  },
   "170344": {
     "id": 170344,
     "symbol": "SILVERUSD",
@@ -8510,6 +8534,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-26T04:15:08Z"
+  },
+  "173949": {
+    "id": 173949,
+    "symbol": "C-ETH-1610-291226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-28T21:30:23Z"
   },
   "173325": {
     "id": 173325,
