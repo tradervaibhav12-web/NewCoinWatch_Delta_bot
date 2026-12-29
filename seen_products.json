@@ -1967,6 +1967,14 @@
     "state": "live",
     "launch_time": "2025-01-24T05:55:13Z"
   },
+  "173968": {
+    "id": 173968,
+    "symbol": "MV-BTC-48400-301226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-29T10:40:00Z"
+  },
   "171767": {
     "id": 171767,
     "symbol": "P-ETH-1250-010127",
@@ -4406,6 +4414,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-12-25T12:05:33Z"
+  },
+  "173969": {
+    "id": 173969,
+    "symbol": "MV-BTC-48200-301226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-29T11:00:00Z"
   },
   "170878": {
     "id": 170878,
