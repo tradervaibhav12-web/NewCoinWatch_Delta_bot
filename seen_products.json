@@ -2247,6 +2247,14 @@
     "state": "live",
     "launch_time": "2026-12-16T16:30:12Z"
   },
+  "174081": {
+    "id": 174081,
+    "symbol": "C-XAUT-3610-311226",
+    "contract_type": "call_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-30T06:25:23Z"
+  },
   "168619": {
     "id": 168619,
     "symbol": "C-ETH-1100-290127",
@@ -7087,14 +7095,6 @@
     "state": "live",
     "launch_time": "2026-12-25T09:15:10Z"
   },
-  "173892": {
-    "id": 173892,
-    "symbol": "C-ETH-1440-311226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-28T12:00:48Z"
-  },
   "173855": {
     "id": 173855,
     "symbol": "C-BTC-48800-311226",
@@ -7102,6 +7102,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-28T12:00:24Z"
+  },
+  "173892": {
+    "id": 173892,
+    "symbol": "C-ETH-1440-311226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-28T12:00:48Z"
   },
   "167306": {
     "id": 167306,
@@ -7119,14 +7127,6 @@
     "state": "live",
     "launch_time": "2026-04-17T10:45:19Z"
   },
-  "173675": {
-    "id": 173675,
-    "symbol": "C-ETH-1580-301226",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-27T12:00:50Z"
-  },
   "173649": {
     "id": 173649,
     "symbol": "C-BTC-49000-301226",
@@ -7134,6 +7134,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-27T12:00:29Z"
+  },
+  "173675": {
+    "id": 173675,
+    "symbol": "C-ETH-1580-301226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-27T12:00:50Z"
   },
   "115662": {
     "id": 115662,
@@ -8710,6 +8718,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-29T15:35:05Z"
+  },
+  "174080": {
+    "id": 174080,
+    "symbol": "P-XAUT-3610-311226",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2026-12-30T06:25:23Z"
   },
   "173402": {
     "id": 173402,
