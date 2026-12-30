@@ -5135,6 +5135,14 @@
     "state": "live",
     "launch_time": "2025-01-22T10:45:15Z"
   },
+  "174188": {
+    "id": 174188,
+    "symbol": "P-BTC-51200-020127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-30T21:50:13Z"
+  },
   "173878": {
     "id": 173878,
     "symbol": "P-ETH-1520-311226",
