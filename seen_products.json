@@ -2191,6 +2191,14 @@
     "state": "live",
     "launch_time": "2026-12-11T12:10:11Z"
   },
+  "174076": {
+    "id": 174076,
+    "symbol": "P-ETH-1610-301226",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-30T05:30:24Z"
+  },
   "172235": {
     "id": 172235,
     "symbol": "C-BTC-54000-080127",
@@ -2335,6 +2343,14 @@
     "state": "live",
     "launch_time": "2026-12-11T12:15:10Z"
   },
+  "174072": {
+    "id": 174072,
+    "symbol": "P-BTC-49400-010127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-30T05:30:04Z"
+  },
   "173387": {
     "id": 173387,
     "symbol": "P-ETH-1800-150127",
@@ -2430,6 +2446,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-10-31T14:00:05Z"
+  },
+  "174074": {
+    "id": 174074,
+    "symbol": "P-ETH-1660-010127",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-30T05:30:21Z"
   },
   "173257": {
     "id": 173257,
@@ -3807,6 +3831,14 @@
     "state": "live",
     "launch_time": "2026-11-27T13:20:09Z"
   },
+  "174077": {
+    "id": 174077,
+    "symbol": "C-ETH-1610-301226",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-30T05:30:25Z"
+  },
   "67711": {
     "id": 67711,
     "symbol": "LAYERUSD",
@@ -4110,6 +4142,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-10-30T12:00:11Z"
+  },
+  "174073": {
+    "id": 174073,
+    "symbol": "C-BTC-49400-010127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-30T05:30:06Z"
   },
   "161323": {
     "id": 161323,
@@ -5726,6 +5766,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-03T09:55:04Z"
+  },
+  "174078": {
+    "id": 174078,
+    "symbol": "P-BTC-49600-010127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-30T05:40:04Z"
   },
   "173924": {
     "id": 173924,
@@ -8407,6 +8455,14 @@
     "state": "live",
     "launch_time": "2025-02-21T09:54:05Z"
   },
+  "174075": {
+    "id": 174075,
+    "symbol": "C-ETH-1660-010127",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-30T05:30:22Z"
+  },
   "173664": {
     "id": 173664,
     "symbol": "P-ETH-1600-301226",
@@ -9102,6 +9158,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-11-27T12:00:10Z"
+  },
+  "174079": {
+    "id": 174079,
+    "symbol": "C-BTC-49600-010127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-30T05:40:05Z"
   },
   "174034": {
     "id": 174034,
