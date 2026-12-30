@@ -1,4 +1,12 @@
 {
+  "172082": {
+    "id": 172082,
+    "symbol": "P-BTC-43000-080127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-18T12:05:09Z"
+  },
   "169303": {
     "id": 169303,
     "symbol": "P-BTC-32000-290127",
@@ -8127,14 +8135,6 @@
     "state": "live",
     "launch_time": "2026-11-20T15:45:04Z"
   },
-  "172082": {
-    "id": 172082,
-    "symbol": "P-BTC-43000-080127",
-    "contract_type": "put_options",
-    "underlying": "BTC",
-    "state": "live",
-    "launch_time": "2026-12-18T12:05:09Z"
-  },
   "165399": {
     "id": 165399,
     "symbol": "ANTBUSD",
@@ -9862,6 +9862,14 @@
     "underlying": "RIVER",
     "state": "live",
     "launch_time": "2026-01-05T10:33:01Z"
+  },
+  "174082": {
+    "id": 174082,
+    "symbol": "MV-BTC-48600-311226",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-30T10:00:00Z"
   },
   "164707": {
     "id": 164707,
