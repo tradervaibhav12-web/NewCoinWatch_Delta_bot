@@ -9407,6 +9407,14 @@
     "state": "live",
     "launch_time": "2026-12-04T23:25:04Z"
   },
+  "174375": {
+    "id": 174375,
+    "symbol": "P-BTC-48800-030127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2026-12-31T14:25:14Z"
+  },
   "174092": {
     "id": 174092,
     "symbol": "P-BTC-49400-020127",
