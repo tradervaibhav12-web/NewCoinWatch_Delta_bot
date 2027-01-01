@@ -1079,14 +1079,6 @@
     "state": "live",
     "launch_time": "2026-12-25T12:00:45Z"
   },
-  "174460": {
-    "id": 174460,
-    "symbol": "C-BTC-49800-040127",
-    "contract_type": "call_options",
-    "underlying": "BTC",
-    "state": "live",
-    "launch_time": "2027-01-01T12:00:27Z"
-  },
   "174476": {
     "id": 174476,
     "symbol": "C-ETH-1650-220127",
@@ -1094,6 +1086,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2027-01-01T12:00:37Z"
+  },
+  "174460": {
+    "id": 174460,
+    "symbol": "C-BTC-49800-040127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-01T12:00:27Z"
   },
   "174385": {
     "id": 174385,
@@ -4174,6 +4174,14 @@
     "underlying": "TST",
     "state": "live",
     "launch_time": "2025-02-20T08:47:01Z"
+  },
+  "174560": {
+    "id": 174560,
+    "symbol": "P-BTC-48200-040127",
+    "contract_type": "put_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-01T14:45:16Z"
   },
   "167300": {
     "id": 167300,
@@ -7503,6 +7511,14 @@
     "state": "live",
     "launch_time": "2026-12-29T16:00:29Z"
   },
+  "174559": {
+    "id": 174559,
+    "symbol": "MV-BTC-49000-020127",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-01T14:45:00Z"
+  },
   "163654": {
     "id": 163654,
     "symbol": "P-BTC-60000-290127",
@@ -8255,6 +8271,14 @@
     "state": "live",
     "launch_time": "2025-02-21T09:54:05Z"
   },
+  "174562": {
+    "id": 174562,
+    "symbol": "MV-BTC-48800-020127",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-01T15:00:00Z"
+  },
   "173412": {
     "id": 173412,
     "symbol": "C-ETH-1300-150127",
@@ -8334,6 +8358,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-28T04:25:08Z"
+  },
+  "174561": {
+    "id": 174561,
+    "symbol": "C-BTC-48200-040127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-01T14:45:17Z"
   },
   "163705": {
     "id": 163705,
