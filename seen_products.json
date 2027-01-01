@@ -3207,14 +3207,6 @@
     "state": "live",
     "launch_time": "2025-07-16T05:52:04Z"
   },
-  "174494": {
-    "id": 174494,
-    "symbol": "P-ETH-1600-040127",
-    "contract_type": "put_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2027-01-01T12:00:46Z"
-  },
   "174471": {
     "id": 174471,
     "symbol": "P-ETH-1650-220127",
@@ -3222,6 +3214,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2027-01-01T12:00:36Z"
+  },
+  "174494": {
+    "id": 174494,
+    "symbol": "P-ETH-1600-040127",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-01T12:00:46Z"
   },
   "161305": {
     "id": 161305,
