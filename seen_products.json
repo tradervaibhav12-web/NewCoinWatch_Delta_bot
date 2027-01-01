@@ -1031,14 +1031,6 @@
     "state": "live",
     "launch_time": "2027-01-01T16:00:31Z"
   },
-  "174460": {
-    "id": 174460,
-    "symbol": "C-BTC-49800-040127",
-    "contract_type": "call_options",
-    "underlying": "BTC",
-    "state": "live",
-    "launch_time": "2027-01-01T12:00:27Z"
-  },
   "174476": {
     "id": 174476,
     "symbol": "C-ETH-1650-220127",
@@ -1046,6 +1038,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2027-01-01T12:00:37Z"
+  },
+  "174460": {
+    "id": 174460,
+    "symbol": "C-BTC-49800-040127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-01T12:00:27Z"
   },
   "174385": {
     "id": 174385,
@@ -3950,6 +3950,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2027-01-01T14:35:08Z"
+  },
+  "174582": {
+    "id": 174582,
+    "symbol": "P-XAUT-3680-080127",
+    "contract_type": "put_options",
+    "underlying": "XAUT",
+    "state": "live",
+    "launch_time": "2027-01-01T16:45:26Z"
   },
   "173414": {
     "id": 173414,
