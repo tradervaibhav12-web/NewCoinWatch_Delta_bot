@@ -1,4 +1,28 @@
 {
+  "174145": {
+    "id": 174145,
+    "symbol": "C-ETH-1500-020127",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2026-12-30T12:00:47Z"
+  },
+  "97412": {
+    "id": 97412,
+    "symbol": "EDENUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "EDEN",
+    "state": "live",
+    "launch_time": "2025-10-01T07:58:07Z"
+  },
+  "155925": {
+    "id": 155925,
+    "symbol": "OILUSD",
+    "contract_type": "perpetual_futures",
+    "underlying": "OIL",
+    "state": "live",
+    "launch_time": "2026-09-30T09:07:35Z"
+  },
   "160636": {
     "id": 160636,
     "symbol": "BEBUSD",
@@ -1527,14 +1551,6 @@
     "state": "live",
     "launch_time": "2027-01-01T16:00:31Z"
   },
-  "174476": {
-    "id": 174476,
-    "symbol": "C-ETH-1650-220127",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2027-01-01T12:00:37Z"
-  },
   "174460": {
     "id": 174460,
     "symbol": "C-BTC-49800-040127",
@@ -1542,6 +1558,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2027-01-01T12:00:27Z"
+  },
+  "174476": {
+    "id": 174476,
+    "symbol": "C-ETH-1650-220127",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-01T12:00:37Z"
   },
   "174385": {
     "id": 174385,
@@ -2454,6 +2478,14 @@
     "underlying": "SNXXB",
     "state": "live",
     "launch_time": "2026-10-29T07:49:21Z"
+  },
+  "174705": {
+    "id": 174705,
+    "symbol": "MV-BTC-47000-030127",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-02T10:00:00Z"
   },
   "174531": {
     "id": 174531,
@@ -7759,6 +7791,14 @@
     "state": "live",
     "launch_time": "2027-01-01T12:05:32Z"
   },
+  "174706": {
+    "id": 174706,
+    "symbol": "MV-BTC-46800-030127",
+    "contract_type": "move_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-02T10:10:00Z"
+  },
   "174417": {
     "id": 174417,
     "symbol": "P-BTC-49000-030127",
@@ -7814,30 +7854,6 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-10-31T13:50:04Z"
-  },
-  "174145": {
-    "id": 174145,
-    "symbol": "C-ETH-1500-020127",
-    "contract_type": "call_options",
-    "underlying": "ETH",
-    "state": "live",
-    "launch_time": "2026-12-30T12:00:47Z"
-  },
-  "97412": {
-    "id": 97412,
-    "symbol": "EDENUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "EDEN",
-    "state": "live",
-    "launch_time": "2025-10-01T07:58:07Z"
-  },
-  "155925": {
-    "id": 155925,
-    "symbol": "OILUSD",
-    "contract_type": "perpetual_futures",
-    "underlying": "OIL",
-    "state": "live",
-    "launch_time": "2026-09-30T09:07:35Z"
   },
   "172891": {
     "id": 172891,
