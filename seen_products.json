@@ -1135,6 +1135,14 @@
     "state": "live",
     "launch_time": "2024-04-10T05:45:05Z"
   },
+  "174777": {
+    "id": 174777,
+    "symbol": "P-ETH-1400-050127",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-02T14:10:27Z"
+  },
   "40003": {
     "id": 40003,
     "symbol": "NEIROUSD",
@@ -2791,6 +2799,14 @@
     "state": "live",
     "launch_time": "2026-11-27T13:20:28Z"
   },
+  "174776": {
+    "id": 174776,
+    "symbol": "C-ETH-1100-260327",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-02T14:10:21Z"
+  },
   "174532": {
     "id": 174532,
     "symbol": "P-ETH-1400-220127",
@@ -3871,6 +3887,14 @@
     "state": "live",
     "launch_time": "2026-10-13T09:20:08Z"
   },
+  "174778": {
+    "id": 174778,
+    "symbol": "C-ETH-1400-050127",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-02T14:10:28Z"
+  },
   "174425": {
     "id": 174425,
     "symbol": "P-ETH-1500-030127",
@@ -4734,6 +4758,14 @@
     "underlying": "NBISB",
     "state": "live",
     "launch_time": "2026-07-15T09:28:06Z"
+  },
+  "174779": {
+    "id": 174779,
+    "symbol": "C-BTC-44000-050127",
+    "contract_type": "call_options",
+    "underlying": "BTC",
+    "state": "live",
+    "launch_time": "2027-01-02T14:15:18Z"
   },
   "98572": {
     "id": 98572,
@@ -5710,6 +5742,14 @@
     "underlying": "BTC",
     "state": "live",
     "launch_time": "2026-12-31T12:05:20Z"
+  },
+  "174780": {
+    "id": 174780,
+    "symbol": "P-ETH-1400-040127",
+    "contract_type": "put_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-02T14:15:25Z"
   },
   "172194": {
     "id": 172194,
@@ -8150,6 +8190,14 @@
     "underlying": "ETH",
     "state": "live",
     "launch_time": "2026-10-30T12:00:45Z"
+  },
+  "174781": {
+    "id": 174781,
+    "symbol": "C-ETH-1400-040127",
+    "contract_type": "call_options",
+    "underlying": "ETH",
+    "state": "live",
+    "launch_time": "2027-01-02T14:15:26Z"
   },
   "17331": {
     "id": 17331,
